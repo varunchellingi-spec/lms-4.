@@ -10,3 +10,4 @@ Open `smart-campus-dashboard.html` in a browser. The page is self-contained and 
 - The stylesheet is shared between light and dark themes through CSS custom properties, avoiding duplicate theme rules.
 "# lms4" 
 "# lms4" 
+"# lms4" 
