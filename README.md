@@ -9,3 +9,4 @@ Open `smart-campus-dashboard.html` in a browser. The page is self-contained and 
 - The card entrance effect uses only `transform` and `opacity`, which are efficient properties to animate. Motion is minimized when `prefers-reduced-motion` is enabled.
 - The stylesheet is shared between light and dark themes through CSS custom properties, avoiding duplicate theme rules.
 "# lms4" 
+"# lms4" 

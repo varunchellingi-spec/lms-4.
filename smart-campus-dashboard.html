@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f7fb" />
+  <meta name="description" content="Your quick view of campus events, student clubs, announcements, and services." />
+  <title>Campus Central — Smart Campus Dashboard</title>
+  <link rel="stylesheet" href="smart-campus-dashboard.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Campus Central home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 9.5 12 4l9 5.5-9 5.5L3 9.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.5 12v4.2c3.4 2.7 7.6 2.7 11 0V12M21 10v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <span class="brand-name">Campus<span>Central</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#events">Events</a>
+        <a href="#clubs">Clubs</a>
+        <a href="#services">Services</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle theme">
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8a8.6 8.6 0 1 0 11.3 11.3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <button class="profile-button" type="button" aria-label="Student profile"><span class="avatar" aria-hidden="true">AS</span><span class="profile-label">Alex Smith</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="welcome" aria-labelledby="welcome-title">
+      <div>
+        <p class="eyebrow">Monday, September 16, 2024</p>
+        <h1 id="welcome-title">Good morning, Alex <span aria-hidden="true">☀️</span></h1>
+        <p class="welcome-copy">Here’s what’s happening around campus today.</p>
+      </div>
+      <div class="date-pill"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Fall semester · Week 4</span></div>
+    </section>
+
+    <div class="section-heading">
+      <div><h2>Your campus at a glance</h2><p>Everything you need, all in one place.</p></div>
+      <a class="text-link" href="#services">View campus map&nbsp; ↗</a>
+    </div>
+
+    <section class="dashboard-grid" aria-label="Campus dashboard">
+      <article class="dashboard-card" id="events" aria-labelledby="events-title">
+        <div class="card-top"><div class="card-heading"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h3m2 0h3m-8 3.5h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><div><h3 id="events-title">Campus Events</h3><p>Find your next favorite thing</p></div></div><span class="card-count">3 upcoming</span></div>
+        <ul class="card-list">
+          <li><div class="item-main"><span class="event-date"><b>18</b><small>Sep</small></span><span class="item-title">Tech & Innovation Fair</span></div><span class="item-meta">10:00 AM</span></li>
+          <li><div class="item-main"><span class="event-date"><b>20</b><small>Sep</small></span><span class="item-title">Riverside Movie Night</span></div><span class="item-meta">7:30 PM</span></li>
+          <li><div class="item-main"><span class="event-date"><b>22</b><small>Sep</small></span><span class="item-title">Fall Farmers Market</span></div><span class="item-meta">11:00 AM</span></li>
+        </ul>
+        <div class="card-footer"><span class="card-footer-note">There’s always something on.</span><a class="text-link" href="#events">All events&nbsp; →</a></div>
+      </article>
+
+      <article class="dashboard-card" id="clubs" aria-labelledby="clubs-title">
+        <div class="card-top"><div class="card-heading"><span class="card-icon green"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2m12-13a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm2 5a4 4 0 0 1 4 4v2m-2-15a4 4 0 0 1 0 8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3 id="clubs-title">Student Clubs</h3><p>Meet people, find your crew</p></div></div><span class="card-count">24 active</span></div>
+        <ul class="card-list">
+          <li><div class="item-main"><span class="club-avatar">🎨</span><span class="item-title">Creative Collective</span></div><span class="tag">Join us</span></li>
+          <li><div class="item-main"><span class="club-avatar">🌱</span><span class="item-title">Green Campus Society</span></div><span class="tag">Join us</span></li>
+          <li><div class="item-main"><span class="club-avatar">💻</span><span class="item-title">Developers Guild</span></div><span class="tag">Join us</span></li>
+        </ul>
+        <div class="card-footer"><span class="card-footer-note">Your people are out there.</span><a class="text-link" href="#clubs">Explore clubs&nbsp; →</a></div>
+      </article>
+
+      <article class="dashboard-card" id="announcements" aria-labelledby="announcements-title">
+        <div class="card-top"><div class="card-heading"><span class="card-icon orange"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Zm-8 13h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3 id="announcements-title">Announcements</h3><p>Important campus updates</p></div></div><span class="card-count">2 new</span></div>
+        <ul class="card-list">
+          <li class="announcement-item unread"><div class="item-main"><span class="item-dot"></span><span class="item-title">Library hours extended for midterms</span></div><span class="item-meta">2h ago</span></li>
+          <li class="announcement-item unread"><div class="item-main"><span class="item-dot"></span><span class="item-title">Fall parking permit registration</span></div><span class="item-meta">Yesterday</span></li>
+          <li><div class="item-main"><span class="item-dot" style="background:var(--border-color)"></span><span class="item-title">Student council nominations open</span></div><span class="item-meta">Sep 13</span></li>
+        </ul>
+        <div class="card-footer"><span class="card-footer-note">Stay in the know.</span><a class="text-link" href="https://lms.kluniversity.in/mod/forum/view.php?id=143720" target="_blank" rel="noopener noreferrer">All announcements&nbsp; →</a></div>
+      </article>
+
+      <article class="dashboard-card" id="services" aria-labelledby="services-title">
+        <div class="card-top"><div class="card-heading"><span class="card-icon blue"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m4.3 7.7 7.7 4.4 7.7-4.4M12 12.2V21m-4-14.5 8 4.6" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span><div><h3 id="services-title">Campus Services</h3><p>Helpful resources, right here</p></div></div><span class="card-count">All systems go</span></div>
+        <ul class="card-list">
+          <li><div class="item-main"><span class="item-dot" style="background:#4889dd"></span><span class="item-title">Library & study spaces</span></div><span class="service-status">Open</span></li>
+          <li><div class="item-main"><span class="item-dot" style="background:#4889dd"></span><span class="item-title">Campus shuttle</span></div><span class="service-status">On time</span></li>
+          <li><div class="item-main"><span class="item-dot" style="background:#4889dd"></span><span class="item-title">IT help desk</span></div><span class="service-status">Available</span></li>
+        </ul>
+        <div class="card-footer"><span class="card-footer-note">Need a hand? We’ve got you.</span><a class="text-link" href="#services">All services&nbsp; →</a></div>
+      </article>
+    </section>
+
+    <aside class="quick-strip" aria-label="Quick campus links">
+      <div><strong>One campus, lots happening.</strong><span>Pick up where you left off with your student resources.</span></div>
+      <a class="card-button" href="#services">Open student portal <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </aside>
+  </main>
+
+  <footer>Campus Central <span aria-hidden="true">·</span> Your campus, connected.</footer>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const toggle = document.getElementById("theme-toggle");
+      const themeColor = document.querySelector('meta[name="theme-color"]');
+      const savedTheme = localStorage.getItem("campus-theme");
+      if (savedTheme === "dark" || savedTheme === "light") root.dataset.theme = savedTheme;
+      const updateButton = () => {
+        const isDark = root.dataset.theme === "dark";
+        toggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
+        themeColor.setAttribute("content", isDark ? "#151722" : "#f5f7fb");
+      };
+      updateButton();
+      toggle.addEventListener("click", () => {
+        root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+        localStorage.setItem("campus-theme", root.dataset.theme);
+        updateButton();
+      });
+    })();
+  </script>
+</body>
+</html>
+
